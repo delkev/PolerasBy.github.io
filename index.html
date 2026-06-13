@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UrbanWear</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- LOADER -->
+
+    <div id="loader">
+
+        <div class="loader-logo">
+            URBANWEAR
+        </div>
+
+    </div>
+
+    <!-- CARRITO -->
+
+    <div class="cart" id="cart">
+
+        <span class="close-cart" onclick="toggleCart()">
+            ✖
+        </span>
+
+        <h2>Carrito</h2>
+
+        <ul id="cartItems"></ul>
+
+    </div>
+
+    <!-- CONTENIDO -->
+
+    <div id="mainContent">
+
+        <nav id="navbar">
+
+            <div class="logo">
+                URBANWEAR
+            </div>
+
+            <ul>
+
+                <li><a href="#">Inicio</a></li>
+
+                <li><a href="#productos">Productos</a></li>
+
+                <li><a href="#">Ofertas</a></li>
+
+                <li><a href="#">Contacto</a></li>
+
+            </ul>
+
+            <div class="cart-btn" onclick="toggleCart()">
+
+                🛒 <span id="contador">0</span>
+
+            </div>
+
+        </nav>
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h1>
+                    Viste tu Estilo
+                </h1>
+
+                <p>
+                    Descubre nuestra colección premium de poleras urbanas.
+                </p>
+
+                <button onclick="document.getElementById('productos').scrollIntoView()">
+                    Comprar Ahora
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- PRODUCTOS -->
+
+        <h2 class="section-title" id="productos">
+            Nueva Colección
+        </h2>
+
+        <section class="products">
+
+            <div class="card">
+
+                <img src="img/polera1.jpg">
+
+                <div class="card-content">
+
+                    <h3>Oversize Black</h3>
+
+                    <div class="price">S/ 79.90</div>
+
+                    <button onclick="addToCart('Oversize Black')">
+                        Agregar al carrito
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="img/polera2.jpg">
+
+                <div class="card-content">
+
+                    <h3>Classic White</h3>
+
+                    <div class="price">S/ 69.90</div>
+
+                    <button onclick="addToCart('Classic White')">
+                        Agregar al carrito
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="img/polera3.jpg">
+
+                <div class="card-content">
+
+                    <h3>Street Red</h3>
+
+                    <div class="price">S/ 89.90</div>
+
+                    <button onclick="addToCart('Street Red')">
+                        Agregar al carrito
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="img/polera4.jpg">
+
+                <div class="card-content">
+
+                    <h3>Urban Blue</h3>
+
+                    <div class="price">S/ 99.90</div>
+
+                    <button onclick="addToCart('Urban Blue')">
+                        Agregar al carrito
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+
+            <p>
+                © 2026 UrbanWear - Todos los derechos reservados
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
